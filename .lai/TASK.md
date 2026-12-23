@@ -1,6 +1,6 @@
 schema: lai-dispatch-v1
 dispatch_id: BNK-O-20261223-003
-state: claimed
+state: blocked
 owner_approved: true
 executor: opencode
 executor_host: lai-agent
@@ -27,3 +27,5 @@ permissions: |
   Tylko minimalne skrypty DEV i dokumentacja Bankmana, commit/push lai/development, instalacja zaleznosci projektu w razie potrzeby i lokalne testy. Bez zmian kodu aplikacji, produkcji, Cloudflare, Vercel deployment, main, codex-control, checkoutu Codexa, wspolnego mechanizmu LAI, konfiguracji modeli, innych uslug i VM. Bez PR i merge. Nie rozszerzaj zakresu; jesli brakuje dostepu do Maca, zakoncz z instrukcja i jawnym ograniczeniem.
 claim_id: LAIO-CLAIM-dad056fc4d9370bf7ef0a9f8
 claimed_at: '2026-12-23T14:06:45Z'
+
+note: 'Odrzucone przez wlasciciela; skrypt i dokumentacja usuniete, diff wzgledem BNK-002 pusty. Nie wznawiac. Raport: https://github.com/kielak1/bankman-portfolio/issues/39#issuecomment-7995705295'
