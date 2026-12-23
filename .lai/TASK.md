@@ -1,6 +1,6 @@
 schema: lai-dispatch-v1
 dispatch_id: BNK-O-20261223-002
-state: claimed
+state: reported
 owner_approved: true
 executor: opencode
 executor_host: lai-agent
@@ -25,14 +25,12 @@ claimed_at: '2026-12-23T13:05:48Z'
 report_refs:
   '39':
     state: reported
-    status: pending
+    status: published
+    url: https://github.com/kielak1/bankman-portfolio/issues/39#issuecomment-7993701873
+    comment_id: 7993701873
     key: 3a172a2c2b90875e2ba53231bdd19d3cf0d505b0ba744b6bdb395228c420776d
     digest: 61860571eb7c0210fdca42e95e617a1ae72c4e09b13e70566d9f7ab7e4c5b819
-    requested_at: '2026-12-23T13:06:36Z'
-    publish_lease:
-      token: 91a29e3be2e3b16617cbb1e85710d481
-      acquired_at: '2026-12-23T13:06:36Z'
-      expires_at: '2026-12-23T13:11:36Z'
+    published_at: '2026-12-23T13:06:39Z'
     results: |-
       Kontrola statyczna tytułu: PASS — <title>Bankman – IT Arcade Game</title> (występuje raz; stary tytuł nie występuje)
       git diff --check: PASS
@@ -42,5 +40,7 @@ report_refs:
     note: Wykonano wyłącznie zatwierdzoną zmianę tytułu. Issue pozostaje otwarte do przeglądu właściciela.
     commit_sha: 08ca8dcfd44405d80175e1be7d028fe17a71d0bf
     actual_model: openai/gpt-6-luna
-report_updated_at: '2026-12-23T13:06:36Z'
+report_updated_at: '2026-12-23T13:06:39Z'
 note: Wykonano wyłącznie zatwierdzoną zmianę tytułu. Issue pozostaje otwarte do przeglądu właściciela.
+report_ref: '#39'
+reported_at: '2026-12-23T13:06:39Z'
