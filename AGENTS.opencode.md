@@ -66,3 +66,7 @@ start work.
 - Follow the project-specific Node/npm version and run applicable checks for
   any future authorized application changes. This setup dispatch does not
   authorize application-code changes.
+
+## Local DEV
+
+Use the existing systemd service `bankman-opencode-dev.service` in lai-agent, port 5174. Owner URL: http://localhost:5174 on Mac Studio via local forwarding. After application changes update dependencies if needed, ensure the service serves the current checkout, verify HTTP and applicable tests, and report URL and SHA. Do not require owner switching or synchronization. No Cloudflare tunnel. Mac forwarding persistence is not yet configured.
