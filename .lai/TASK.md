@@ -1,6 +1,6 @@
 schema: lai-dispatch-v1
 dispatch_id: BNK-O-20261223-001
-state: claimed
+state: reported
 owner_approved: true
 executor: opencode
 executor_host: lai-agent
@@ -25,14 +25,12 @@ claimed_at: '2026-12-23T12:31:17Z'
 report_refs:
   '39':
     state: reported
-    status: pending
+    status: published
+    url: https://github.com/kielak1/bankman-portfolio/issues/39#issuecomment-7992727768
+    comment_id: 7992727768
     key: 7e8d3a652fcbc4899d43994db15c35256b49332886c9f98baaad3bf1645605a4
     digest: eadbe32eb91774759dc1a6518b62ef10f8722ea030fc4e3fee47bcc17f0e8661
-    requested_at: '2026-12-23T12:34:03Z'
-    publish_lease:
-      token: 2ee7535425951edc80327d484ce9c0c6
-      acquired_at: '2026-12-23T12:34:03Z'
-      expires_at: '2026-12-23T12:39:03Z'
+    published_at: '2026-12-23T12:34:05Z'
     results: |-
       | Check | Result |
       | --- | --- |
@@ -44,6 +42,8 @@ report_refs:
       open for owner review.
     commit_sha: b4b7262d6003a7b623e281191254a4daeb5c6c60
     actual_model: openai/gpt-6-luna
-report_updated_at: '2026-12-23T12:34:03Z'
+report_updated_at: '2026-12-23T12:34:05Z'
 note: Committed and pushed to lai/development as b4b7262d6003a7b623e281191254a4daeb5c6c60. Issue remains
   open for owner review.
+report_ref: '#39'
+reported_at: '2026-12-23T12:34:05Z'
