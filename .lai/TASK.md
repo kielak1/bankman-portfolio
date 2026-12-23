@@ -1,10 +1,10 @@
 schema: lai-dispatch-v1
 dispatch_id: BNK-O-20261223-003
-state: claimed
+state: approved
 owner_approved: true
 executor: opencode
 executor_host: lai-agent
-model: opencode/deepseek-v4.1-flash-free
+model: openai/gpt-6-luna
 target_host: lai-agent
 repository: kielak1/bankman-portfolio
 base_branch: lai/development
@@ -25,5 +25,3 @@ acceptance: |
   Jeden lokalny endpoint 127.0.0.1:5173 na Macu, wybor wersji Codex/OpenCode, brak jednoczesnych serwerow DEV na tym endpointcie. Sprawdz wolny port i tozsamosc procesu przed zatrzymaniem; nie zatrzymuj obcych uslug. Przetestuj oba warianty w zakresie rzeczywistego dostepu, w tym tytul wersji OpenCode Bankman – IT Arcade Game. Rozroznij testy wykonane od wymagajacych wlasciciela na Macu. Raport w Issue #39 ze SHA, wynikami i poleceniami. Issue otwarte.
 permissions: |
   Tylko minimalne skrypty DEV i dokumentacja Bankmana, commit/push lai/development, instalacja zaleznosci projektu w razie potrzeby i lokalne testy. Bez zmian kodu aplikacji, produkcji, Cloudflare, Vercel deployment, main, codex-control, checkoutu Codexa, wspolnego mechanizmu LAI, konfiguracji modeli, innych uslug i VM. Bez PR i merge. Nie rozszerzaj zakresu; jesli brakuje dostepu do Maca, zakoncz z instrukcja i jawnym ograniczeniem.
-claim_id: LAIO-CLAIM-e5ec06f7b5ea1063c0310079
-claimed_at: '2026-12-23T13:59:43Z'
