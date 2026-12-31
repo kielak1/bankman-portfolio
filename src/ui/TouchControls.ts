@@ -1,6 +1,6 @@
 import type { MovementState } from '../game/systems/InputController';
 
-const DIRECTION_THRESHOLD = 0.28;
+const DIRECTION_THRESHOLD = 0.2;
 
 export class TouchControls {
   private readonly root: HTMLDivElement;
@@ -20,7 +20,7 @@ export class TouchControls {
   constructor(parent: HTMLElement, onInteraction: () => void) {
     this.onInteraction = onInteraction;
     this.root = document.createElement('div');
-    this.root.className = 'touch-controls';
+    this.root.className = 'touch-controls visible';
     this.root.setAttribute('aria-label', 'Touch controls');
 
     this.pad = document.createElement('div');
@@ -114,7 +114,7 @@ export class TouchControls {
       left: x < -DIRECTION_THRESHOLD,
       right: x > DIRECTION_THRESHOLD,
     };
-    this.knob.style.transform = `translate(${x * radius * 0.48}px, ${y * radius * 0.48}px)`;
+    this.knob.style.transform = `translate(${x * radius * 0.6}px, ${y * radius * 0.6}px)`;
   }
 
   private createActionButton(label: string, ariaLabel: string, action: () => void): HTMLButtonElement {
